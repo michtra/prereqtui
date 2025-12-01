@@ -1,0 +1,6 @@
+requests
+beautifulsoup4
+lxml
+networkx
+matplotlib
+windows-curses; platform_system=="Windows"
